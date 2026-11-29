@@ -1,0 +1,41 @@
+sample_code,collection_date,taxon_name,common_label,sequence_accession,marker_gene,sample_station,sample_latitude,sample_longitude,reference_database,sequence_record_url,identification_method
+EDNA-S-001,2026-01-05,Thunnus albacares,Yellowfin tuna,TEST-ACC-00001,COI,ST-01,15.19466,72.80005,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-002,2026-01-06,Xiphias gladius,Swordfish,TEST-ACC-00002,16S,ST-05,16.70294,74.04211,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-003,2026-01-07,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00003,COI,ST-04,16.35117,73.75507,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-004,2026-01-08,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00004,COI,ST-03,15.98532,73.45337,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-005,2026-01-09,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00005,16S,ST-02,15.54876,73.10644,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-006,2026-01-08,Thunnus albacares,Yellowfin tuna,TEST-ACC-00006,16S,ST-01,15.19493,72.79092,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-007,2026-01-09,Xiphias gladius,Swordfish,TEST-ACC-00007,COI,ST-05,16.698,74.04214,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-008,2026-01-10,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00008,12S,ST-04,16.35072,73.75138,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-009,2026-01-11,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00009,COI,ST-03,15.98257,73.44744,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-010,2026-01-12,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00010,COI,ST-02,15.55243,73.10079,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-011,2026-01-11,Thunnus albacares,Yellowfin tuna,TEST-ACC-00011,12S,ST-01,15.20926,72.79951,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-012,2026-01-12,Xiphias gladius,Swordfish,TEST-ACC-00012,16S,ST-05,16.68886,74.05182,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-013,2026-01-13,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00013,COI,ST-04,16.35132,73.74442,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-014,2026-01-14,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00014,16S,ST-03,15.98568,73.45434,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-015,2026-01-15,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00015,COI,ST-02,15.53961,73.08042,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-016,2026-01-14,Thunnus albacares,Yellowfin tuna,TEST-ACC-00016,16S,ST-01,15.20694,72.79832,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-017,2026-01-15,Xiphias gladius,Swordfish,TEST-ACC-00017,COI,ST-05,16.68974,74.04827,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-018,2026-01-16,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00018,COI,ST-04,16.3397,73.75514,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-019,2026-01-17,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00019,COI,ST-03,15.99283,73.45912,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-020,2026-01-18,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00020,12S,ST-02,15.55851,73.10619,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-021,2026-01-17,Thunnus albacares,Yellowfin tuna,TEST-ACC-00021,16S,ST-01,15.20785,72.80438,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-022,2026-01-18,Xiphias gladius,Swordfish,TEST-ACC-00022,16S,ST-05,16.69359,74.05682,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-023,2026-01-19,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00023,16S,ST-04,16.35928,73.74492,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-024,2026-01-20,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00024,COI,ST-03,16.0089,73.46655,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-025,2026-01-21,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00025,16S,ST-02,15.53743,73.10622,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-026,2026-01-20,Thunnus albacares,Yellowfin tuna,TEST-ACC-00026,16S,ST-01,15.18924,,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-027,2026-01-21,Xiphias gladius,Swordfish,TEST-ACC-00027,12S,ST-05,16.70415,74.06135,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-028,2026-01-22,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00028,16S,ST-04,16.33909,73.75043,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-029,2026-01-23,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00029,COI,ST-03,15.99124,73.43221,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-030,2026-01-24,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00030,COI,ST-02,15.53933,73.09664,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-031,2026-01-23,Thunnus albacares,Yellowfin tuna,TEST-ACC-00031,COI,ST-01,15.21324,72.79512,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-032,2026-01-24,Xiphias gladius,Swordfish,TEST-ACC-00032,16S,ST-05,16.70176,74.03816,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-033,2026-01-25,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00033,12S,ST-04,16.35946,73.73556,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-034,2026-01-26,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00034,12S,ST-03,16.00947,73.44426,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-035,2026-01-27,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00035,12S,ST-02,15.56481,73.10398,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-036,2026-01-26,Thunnus albacares,Yellowfin tuna,TEST-ACC-00036,12S,ST-01,15.20895,72.80658,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-037,2026-01-27,Xiphias gladius,Swordfish,TEST-ACC-00037,COI,ST-05,16.69264,74.04459,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-038,2026-01-28,Thunnus thynnus,Atlantic bluefin tuna,TEST-ACC-00038,COI,ST-04,16.36897,73.75899,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-039,2026-01-29,Coryphaena hippurus,Mahi-mahi,TEST-ACC-00039,16S,ST-03,16.01654,73.45582,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation
+EDNA-S-040,2026-01-30,Katsuwonus pelamis,Skipjack tuna,TEST-ACC-00040,16S,ST-02,15.55566,73.10338,SYNTHETIC_TEST_PLACEHOLDER,,synthetic test annotation

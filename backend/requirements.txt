@@ -1,0 +1,30 @@
+# Backend Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# Configuration & Settings
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.1
+
+# Database & ORM (PostgreSQL)
+sqlalchemy>=2.0.35
+psycopg2-binary>=2.9.9
+alembic>=1.13.3
+
+# Data Processing & Analysis
+pandas>=2.2.0
+numpy>=1.26.0
+openpyxl>=3.1.5
+xlrd>=2.0.1
+
+# Network & Registry Integration (WoRMS / GBIF API)
+requests>=2.32.0
+httpx>=0.27.0
+
+# Future Stage: Semantic Embeddings & Matching
+torch>=2.1.0
+sentence-transformers>=3.0.0
+scikit-learn>=1.4.0
+rapidfuzz>=3.8.0

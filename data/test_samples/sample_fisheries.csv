@@ -1,0 +1,41 @@
+landing_record,catch_date,species_scientific,species_common,catch_weight_kg,individual_count,fishing_zone,lat,lon,gear_type,vessel_code
+FISH-001,2026-01-05,Thunnus albacares,Yellowfin tuna,120.4,2,ST-01,15.2039,72.78664,Purse seine,VES-01
+FISH-002,2026-01-06,Xiphias gladius,Swordfish,150.1,5,ST-03,15.999,73.42495,Purse seine,VES-02
+FISH-003,2026-01-07,Thunnus thynnus,Atlantic bluefin tuna,240.5,35,ST-05,16.69605,74.05718,Longline,VES-03
+FISH-004,2026-01-08,Coryphaena hippurus,Mahi-mahi,99.5,34,ST-02,15.54274,73.08952,Gillnet,VES-04
+FISH-005,2026-01-09,Katsuwonus pelamis,Skipjack tuna,154.6,25,ST-04,16.36171,73.7497,Purse seine,VES-05
+FISH-006,2026-01-08,Thunnus albacares,Yellowfin tuna,234.7,4,ST-01,15.20352,72.80871,Longline,VES-06
+FISH-007,2026-01-09,Xiphias gladius,Swordfish,45.8,31,ST-03,15.9985,73.45131,Longline,VES-07
+FISH-008,2026-01-10,THUNNUS THYNNUS,Atlantic bluefin tuna,30.4,12,ST-05,16.67237,74.03246,Longline,VES-08
+FISH-009,2026-01-11,Coryphaena hippurus,Mahi-mahi,204.9,37,ST-02,15.54736,73.10351,Purse seine,VES-01
+FISH-010,2026-01-12,Katsuwonus pelamis,Skipjack tuna,,22,ST-04,16.3596,73.7394,Longline,VES-02
+FISH-011,2026-01-11,Thunnus albacares,Yellowfin tuna,102.7,33,ST-01,15.1737,72.82107,Gillnet,VES-03
+FISH-012,2026-01-12,Xiphias gladius,Swordfish,15.9,36,ST-03,16.00283,73.46232,Longline,VES-04
+FISH-013,2026-01-13,Thunnus thynnus,Atlantic bluefin tuna,54.5,7,ST-05,16.70902,74.07029,Longline,VES-05
+FISH-014,2026-01-14, Coryphaena hippurus ,Mahi-mahi,111.9,21,ST-02,15.57776,73.11943,Gillnet,VES-06
+FISH-015,2026-01-15,Katsuwonus pelamis,Skipjack tuna,72.1,17,ST-04,16.37334,73.75264,Gillnet,VES-07
+FISH-016,2026-01-14,Thunnus albacares,Yellowfin tuna,151.0,16,ST-01,15.14691,72.78807,Gillnet,VES-08
+FISH-017,2026-01-15,Xiphias gladius,Swordfish,77.3,4,ST-03,15.99406,73.43875,Purse seine,VES-01
+FISH-018,2026-01-16,Thunnus thynnus,Atlantic bluefin tuna,79.5,34,ST-05,16.68298,74.04448,Longline,VES-02
+FISH-019,2026-01-17,Coryphaena hippurus,Mahi-mahi,177.7,20,ST-02,15.52357,73.09976,Gillnet,VES-03
+FISH-020,2026-01-18,Katsuwonus pelamis,Skipjack tuna,249.0,8,ST-04,16.34853,73.73618,Purse seine,VES-04
+FISH-021,2026-01-17,Thunnus albacares,Yellowfin tuna,97.9,10,ST-01,15.23928,72.78506,Longline,VES-05
+FISH-022,2026-01-18,Xiphias gladius,Swordfish,123.6,22,ST-03,15.98918,73.43221,Longline,VES-06
+FISH-023,2026-01-19,THUNNUS THYNNUS,Atlantic bluefin tuna,130.3,33,ST-05,16.70404,74.03523,Purse seine,VES-07
+FISH-024,2026-01-20,Coryphaena hippurus,Mahi-mahi,247.0,11,ST-02,15.53985,73.10448,Gillnet,VES-08
+FISH-025,2026-01-21,Katsuwonus pelamis,Skipjack tuna,248.1,33,ST-04,16.34281,73.73795,Longline,VES-01
+FISH-026,2026-01-20,Thunnus albacares,Yellowfin tuna,217.8,8,ST-01,15.22438,72.81808,Gillnet,VES-02
+FISH-027,2026-01-21,Xiphias gladius,Swordfish,76.6,10,ST-03,16.00196,73.44581,Longline,VES-03
+FISH-028,2026-01-22,Thunnus thynnus,Atlantic bluefin tuna,77.7,10,ST-05,16.69386,74.04197,Longline,VES-04
+FISH-029,2026-01-23,Coryphaena hippurus,Mahi-mahi,115.2,6,ST-02,15.52662,73.10535,Gillnet,VES-05
+FISH-030,2026-01-24,Katsuwonus pelamis,Skipjack tuna,107.1,9,ST-04,16.37879,73.74551,Gillnet,VES-06
+FISH-031,2026-01-23,Thunnus albacares,Yellowfin tuna,168.3,17,ST-01,15.18655,72.78591,Gillnet,VES-07
+FISH-032,2026-01-24, Xiphias gladius ,Swordfish,197.2,12,ST-03,16.00954,73.4546,Purse seine,VES-08
+FISH-033,2026-01-25,Thunnus thynnus,Atlantic bluefin tuna,138.3,23,ST-05,16.68153,74.04421,Gillnet,VES-01
+FISH-034,2026-01-26,Coryphaena hippurus,Mahi-mahi,26.2,16,ST-02,15.54621,73.10785,Purse seine,VES-02
+FISH-035,2026-01-27,Katsuwonus pelamis,Skipjack tuna,226.6,6,ST-04,16.3857,73.73751,Gillnet,VES-03
+FISH-036,2026-01-26,Thunnus albacares,Yellowfin tuna,134.7,8,ST-01,15.19669,72.77456,Purse seine,VES-04
+FISH-037,2026-01-27,Xiphias gladius,Swordfish,185.6,35,ST-03,15.99397,73.46339,Longline,VES-05
+FISH-038,2026-01-28,Thunnus thynnus,Atlantic bluefin tuna,201.6,24,ST-05,16.70261,74.03717,Gillnet,VES-06
+FISH-039,2026-01-29,Coryphaena hippurus,Mahi-mahi,51.1,20,ST-02,15.57276,73.10543,Longline,VES-07
+FISH-040,2026-01-30,Katsuwonus pelamis,Skipjack tuna,228.6,34,ST-04,16.34332,73.76376,Purse seine,VES-08

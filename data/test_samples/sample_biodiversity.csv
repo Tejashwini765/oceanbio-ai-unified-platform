@@ -1,0 +1,41 @@
+occurrenceID,eventDate,scientificName,vernacularName,taxonRank,aphiaID,samplingStation,decimalLatitude,decimalLongitude,basisOfRecord,dataset_source
+BIO-001,2026-01-05,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.19803,72.79152,HumanObservation,OceanBio controlled test collection
+BIO-002,2026-01-06,Xiphias gladius,Swordfish,species,,ST-04,16.37359,73.75867,HumanObservation,OceanBio controlled test collection
+BIO-003,2026-01-07,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.5446,73.07662,HumanObservation,OceanBio controlled test collection
+BIO-004,2026-01-08,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.68492,74.04318,HumanObservation,OceanBio controlled test collection
+BIO-005,2026-01-09,katsuwonus pelamis,Skipjack tuna,species,,ST-03,15.97519,73.45464,HumanObservation,OceanBio controlled test collection
+BIO-006,2026-01-08,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.20471,72.79735,HumanObservation,OceanBio controlled test collection
+BIO-007,2026-01-09,Xiphias gladius,Swordfish,species,,ST-04,16.32241,73.75089,HumanObservation,OceanBio controlled test collection
+BIO-008,2026-01-10,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.57067,73.10775,HumanObservation,OceanBio controlled test collection
+BIO-009,2026-01-11,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.67669,74.06241,HumanObservation,OceanBio controlled test collection
+BIO-010,2026-01-12,Katsuwonus pelamis,Skipjack tuna,species,,ST-03,16.0034,73.45415,HumanObservation,OceanBio controlled test collection
+BIO-011,2026-01-11,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.1998,72.80648,HumanObservation,OceanBio controlled test collection
+BIO-012,2026-01-12, Xiphias gladius ,Swordfish,species,,ST-04,16.3359,73.7726,HumanObservation,OceanBio controlled test collection
+BIO-013,2026-01-13,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.52935,73.0919,HumanObservation,OceanBio controlled test collection
+BIO-014,2026-01-14,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.69928,74.05945,HumanObservation,OceanBio controlled test collection
+BIO-015,2026-01-15,Katsuwonus pelamis,Skipjack tuna,species,,ST-03,15.9954,73.44146,HumanObservation,OceanBio controlled test collection
+BIO-016,2026-01-14,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.20527,72.80689,HumanObservation,OceanBio controlled test collection
+BIO-017,2026-01-15,Xiphias gladius,Swordfish,species,,ST-04,16.35928,,HumanObservation,OceanBio controlled test collection
+BIO-018,2026-01-16,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.56121,73.11486,HumanObservation,OceanBio controlled test collection
+BIO-019,2026-01-17,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.69181,74.04547,HumanObservation,OceanBio controlled test collection
+BIO-020,2026-01-18,Katsuwonus pelamis,Skipjack tuna,species,,ST-03,16.00026,73.44594,HumanObservation,OceanBio controlled test collection
+BIO-021,2026-01-17,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.20641,72.7956,HumanObservation,OceanBio controlled test collection
+BIO-022,2026-01-18,Xiphias gladius,Swordfish,species,,ST-04,16.3487,73.74131,HumanObservation,OceanBio controlled test collection
+BIO-023,2026-01-19,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.56093,73.09577,HumanObservation,OceanBio controlled test collection
+BIO-024,2026-01-20,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.71684,74.05272,HumanObservation,OceanBio controlled test collection
+BIO-025,2026-01-21,Katsuwonus pelamis,Skipjack tuna,species,,ST-03,15.99865,73.44869,HumanObservation,OceanBio controlled test collection
+BIO-026,2026-01-20,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.20714,72.80445,HumanObservation,OceanBio controlled test collection
+BIO-027,2026-01-21,Xiphias gladius,Swordfish,species,,ST-04,16.34051,73.73523,HumanObservation,OceanBio controlled test collection
+BIO-028,2026-01-22,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.55043,73.1171,HumanObservation,OceanBio controlled test collection
+BIO-029,2026-01-23,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.71576,74.05212,HumanObservation,OceanBio controlled test collection
+BIO-030,2026-01-24,katsuwonus pelamis,Skipjack tuna,species,,ST-03,15.98746,73.43442,HumanObservation,OceanBio controlled test collection
+BIO-031,2026-01-23,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.20369,72.81741,HumanObservation,OceanBio controlled test collection
+BIO-032,2026-01-24,Xiphias gladius,Swordfish,species,,ST-04,16.33867,73.73488,HumanObservation,OceanBio controlled test collection
+BIO-033,2026-01-25,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.54391,73.09843,HumanObservation,OceanBio controlled test collection
+BIO-034,2026-01-26,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.69022,74.02443,HumanObservation,OceanBio controlled test collection
+BIO-035,2026-01-27,Katsuwonus pelamis,Skipjack tuna,species,,ST-03,16.01857,73.48236,HumanObservation,OceanBio controlled test collection
+BIO-036,2026-01-26,Thunnus albacares,Yellowfin tuna,species,,ST-01,15.23013,72.8057,HumanObservation,OceanBio controlled test collection
+BIO-037,2026-01-27, Xiphias gladius ,Swordfish,species,,ST-04,16.35095,73.76556,HumanObservation,OceanBio controlled test collection
+BIO-038,2026-01-28,Thunnus thynnus,Atlantic bluefin tuna,species,,ST-02,15.54857,73.09402,HumanObservation,OceanBio controlled test collection
+BIO-039,2026-01-29,Coryphaena hippurus,Mahi-mahi,species,,ST-05,16.69334,74.06408,HumanObservation,OceanBio controlled test collection
+BIO-040,2026-01-30,Katsuwonus pelamis,Skipjack tuna,species,,ST-03,15.99146,73.43836,HumanObservation,OceanBio controlled test collection
